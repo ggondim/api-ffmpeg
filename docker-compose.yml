@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  api-ffmpeg:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - CONCURRENCY_LIMIT=5
+    restart: unless-stopped
